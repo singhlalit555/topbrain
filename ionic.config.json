@@ -1,0 +1,7 @@
+{
+  "name": "wisemate",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
