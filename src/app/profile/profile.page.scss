@@ -1,0 +1,95 @@
+.round-corners{
+    border-radius: 24px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+
+
+
+textarea{
+
+    width: 95%;
+    //  border:0.1px; 
+     margin-left:15px; 
+    //  margin-right:1px; 
+    //  outline: solid; 
+     background-color: var(--ion-background-color);
+     color:var(--ion-text-color)
+}
+
+
+@media (max-width: 959px){
+
+    .avatar {
+        vertical-align: middle;
+        max-width: 300px;
+        max-height: 300px;
+        border-radius: 50%;
+        border-width: 15px;
+        // border: 5px solid red;
+        // margin-left:75px;
+      }
+    }
+
+
+    @media (min-width: 959px){
+
+        .avatar {
+            vertical-align: middle;
+            max-width: 300px;
+            max-height: 300px;
+            border-radius: 50%;
+            border-width: 15px;
+            // border: 5px solid red;
+            // margin-left:75px;
+          }
+        }
+
+
+
+        .container {
+            position: relative;
+            width: 70%;
+            max-width: 400px;
+          }
+          
+          .image {
+            display: block;
+            width: 70%;
+            height: auto;
+          }
+          
+          .overlay {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height:70%;
+            width:70%;
+            opacity: 0;
+            transition: .3s ease;
+            background-color:FFFFFF;
+          }
+          
+          .container:hover .overlay {
+            opacity: 1;
+          }
+          
+          .icon {
+            color: white;
+            font-size: 100px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+            text-align: center;
+          }
+          
+          .fa-user:hover {
+            color: #eee;
+          }

@@ -1,0 +1,180 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="end">
+      <p style="text-align: right">
+        <button (click)="navigate('/signup')" class="w3-btn w3-white w3-border w3-border-red w3-round-large"
+          style="margin-right: 20px;">
+          Become - Creator</button>
+      </p>
+
+    </ion-buttons>
+    <ion-title class="w3-hide-medium w3-hide-large ion-text-left">topbrain
+    </ion-title>
+    <ion-title class="w3-hide-small ion-text-left" style="padding-left:100px;">topbrain</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="w3-container w3-hide-small" style="padding:60px 106px; width:100%;">
+    <div class="w3-row-padding">
+
+
+
+
+      <div class="w3-col m6">
+
+        <div class="w3-card-4">
+          <header class="w3-container w3-light-grey">
+            <div class="w3-col m8 s8">
+              <img src='{{photoURL}}' alt="Avatar" class="w3-left w3-circle w3-margin-right" style="width:60px;">
+              <h3>{{serviceName}}</h3>
+            </div>
+
+
+            <div class="w3-col m4 s4">
+              <p> <i class="fa fa-file"></i>&nbsp; Price: &nbsp; &nbsp;{{servicePrice}} </p>
+
+            </div>
+
+          </header>
+          <div class="w3-container">
+
+            <p>{{serviceDuration}} Minutes Video Call</p>
+            <hr>
+            <img src="assets/video.png" alt="Avatar" class="w3-left w3-circle w3-margin-right"
+              style="width:60px;margin-top:5px;">
+            <!-- <ion-icon  class="w3-left w3-circle w3-margin-right" style="width:60px"name="videocam-outline"></ion-icon> -->
+            <p>{{serviceDescription}}</p><br>
+          </div>
+          <!-- <button class="w3-button w3-block w3-dark-grey" (click)="navigate('/'+userName+'/'+result.id)">+ Connect</button> -->
+
+          
+        </div>
+
+      </div>
+
+
+
+
+      <div class="w3-col m6" *ngIf="daysList.length>0">
+        <div class="w3-col m8">
+          <ion-datetime presentation="date" (ionChange)="doSomething($event)" [isDateEnabled]="isWeekday">
+          </ion-datetime>
+        </div>
+
+        <div class="w3-col m4">
+          <div *ngIf="availSlots.length>0">
+            <!-- <h3 style="text-align: center">Select time slots</h3> -->
+
+            <!-- <table class="table table-striped table-bordered"> -->
+            <thead>
+              <tr>
+
+                <th>Slots</th>
+                <!-- <th>Role</th> -->
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let a of availSlots">
+
+                <td>
+                  <ion-button (click)="navigate('/'+userName+'/'+serviceID+'/'+selectedDate+'T'+a)"> {{a}}</ion-button>
+                <td>
+              </tr>
+            </tbody>
+            <!-- </table> -->
+
+          </div>
+
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+
+
+
+
+  <div class="w3-container w3-hide-medium w3-hide-large">
+    <div class="w3-row-padding">
+
+
+
+
+      <div class="w3-col m6" style="padding:15px 2px;">
+
+        <div class="w3-card-4">
+          <header class="w3-container w3-light-grey">
+            <div class="w3-col m8 s8">
+              <img src='{{photoURL}}' alt="Avatar" class="w3-left w3-circle w3-margin-right" style="width:60px;">
+              <h3>{{serviceName}}</h3>
+            </div>
+
+
+            <div class="w3-col m4 s4">
+              <p> <i class="fa fa-file"></i>&nbsp; Price: &nbsp; &nbsp;{{servicePrice}} </p>
+
+            </div>
+
+          </header>
+          <div class="w3-container">
+
+            <p>{{serviceDuration}} Minutes Video Call</p>
+            <hr>
+            <img src="assets/video.png" alt="Avatar" class="w3-left w3-circle w3-margin-right"
+              style="width:60px;margin-top:5px;">
+            <!-- <ion-icon  class="w3-left w3-circle w3-margin-right" style="width:60px"name="videocam-outline"></ion-icon> -->
+            <p>{{serviceDescription}}</p><br>
+          </div>
+          <!-- <button class="w3-button w3-block w3-dark-grey" (click)="navigate('/'+userName+'/'+result.id)">+ Connect</button> -->
+        </div>
+
+      </div>
+
+
+
+
+      <div class="w3-col m6" *ngIf="daysList.length>0">
+        <div class="w3-col m8">
+          <ion-datetime presentation="date" (ionChange)="doSomething($event)" [isDateEnabled]="isWeekday">
+          </ion-datetime>
+        </div>
+
+        <div class="w3-col m4">
+          <div *ngIf="availSlots.length>0">
+            <!-- <h3 style="text-align: center">Select time slots</h3> -->
+
+            <!-- <table class="table table-striped table-bordered"> -->
+            <thead>
+              <tr>
+
+                <th>Slots</th>
+                <!-- <th>Role</th> -->
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let a of availSlots">
+
+                <td>
+                  <ion-button (click)="navigate('/'+userName+'/'+serviceID+'/'+selectedDate+'T'+a)"> {{a}}</ion-button>
+                <td>
+              </tr>
+            </tbody>
+            <!-- </table> -->
+
+          </div>
+
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+
+
+
+</ion-content>

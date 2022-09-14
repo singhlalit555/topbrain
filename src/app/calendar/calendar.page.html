@@ -1,0 +1,81 @@
+<ion-header class="ion-no-border" [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">
+      Set Availablity
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+
+  <div class="w3-container  w-large " style="width:70%; margin:0 auto;">
+    <table class="table table-striped table-bordered" style="width:70%;">
+      <thead>
+
+        <tr>
+          <th>Days</th>
+          <th>Slots</th>
+          <!-- <th>Role</th> -->
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let d of daysList">
+
+          <td style="width:150px;">
+            <ion-checkbox color="primary" required="true" #agreeCtrl="ngModel" [(ngModel)]="d.isAvail" slot="start">
+            </ion-checkbox>
+            {{d.day}}
+          </td>
+          <td *ngIf="!d.isAvail">
+            <ion-label>Unavailable</ion-label>
+          </td>
+          <td>
+        <tr *ngFor="let s of d.slots;let i = index">
+          <!-- <td>{{s.startTime}} </td> -->
+          <td *ngIf="d.isAvail" style="width:125px;">
+            <ion-select [(ngModel)]="s.startTime" interface="popover" placeholder="Select..">
+              <ion-select-option *ngFor="let option of allTimes" value="{{option}}">
+                <h4>{{ option }}</h4>
+              </ion-select-option>
+            </ion-select>
+          </td>
+
+          <td *ngIf="d.isAvail" style="width:125px;">
+            <ion-select [(ngModel)]="s.endTime" interface="popover" placeholder="Select..">
+              <ion-select-option *ngFor="let option of allTimes" value="{{option}}">
+                {{ option }}
+                <!-- <h4>{{ option }}</h4> -->
+              </ion-select-option>
+            </ion-select>
+
+          </td>
+          <td *ngIf="d.isAvail && d.slots.length==1">
+            <ion-icon (click)="d.slots.push({})" name="add-circle-outline"></ion-icon>
+            <!-- <ion-icon (click)="d.slots.splice(i,1)" name="close-circle-outline"></ion-icon> -->
+          </td>
+
+          <td *ngIf="d.isAvail && d.slots.length>1">
+            <ion-icon (click)="d.slots.push({})" name="add-circle-outline"></ion-icon>
+            <ion-icon (click)="d.slots.splice(i,1)" name="close-circle-outline"></ion-icon>
+          </td>
+
+        </tr>
+
+        </td>
+
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+
+  <p style="text-align: center;">
+    <button (click)="updateCalendar()" class="w3-button w3-black w3-round-xxlarge">
+      Update Availablity</button>
+  </p>
+
+</ion-content>

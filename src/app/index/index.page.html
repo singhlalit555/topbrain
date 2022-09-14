@@ -1,0 +1,126 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="bar-header">
+    <ion-buttons slot="end">
+
+      <p style="text-align: right"><button (click)="navigate('login')"
+        class="w3-button w3-border w3-round-xxlarge">Login</button>
+    </p>
+  &nbsp;
+    <p style="text-align: right"><button (click)="navigate('/signup')"
+      class="w3-button w3-black w3-round-xxlarge"> Sign-Up</button>
+  </p>
+    
+    </ion-buttons>
+
+    <ion-title>
+      <!-- <ion-button >Outline + Round</ion-button> -->
+
+    </ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+
+  <!-- Promo Section - "We know design" -->
+
+  <div class="w3-container w3-padding-64 w-large" style="width:80%; margin:0 auto;">
+    <!-- <h2><span>Welcome to Qtometa</span></h2> -->
+    <div class="strike">
+      <span>Welcome to Qtometa</span>
+    </div>
+
+    <div class="w3-row-padding">
+      <div class="w3-col" style="text-align: center;">
+        <!-- <h3>Learn about our work.</h3> -->
+        <p>Qtometa is exceled in Pega BPM technology and providing services to people, organization in training,
+          development and support.</p>
+        <p>Our team is expertise in Angular, ionic and firebase for Mobile and Web development.</p>
+        <p><a (click)="navigate('videos')" class="w3-button w3-black"><i class="fa fa-th"> </i> View Our
+            Works</a></p>
+      </div>
+      <!-- <div class="w3-col m6">
+              <div class="video-container">
+                  <iframe width="560" height="315" [src]="transformURL(linkList[0])" title="YouTube video player"
+                      frameborder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowfullscreen></iframe>
+              </div>
+          </div> -->
+    </div>
+  </div>
+
+  <div class="w3-container w3-light-grey" style="padding:60px 16px">
+    <div class="w3-row-padding">
+      <div class="w3-col m6">
+        <img src="assets/pega.png">
+      </div>
+      <div class="w3-col m6">
+        <div>
+          <h3 style="text-align: center">Pega training</h3>
+          <p>
+            PEGA is a BPM (Business process management) low-code development tool/platform to develop an
+            enterprise level application to automate the business processes.<br>
+            Qtometa is team of certified lead system architect(CLSA) and offering pega training for Senior
+            and
+            Entry level with realtime project experience.
+          </p>
+
+        </div>
+        <p style="text-align: center"><button (click)="navigate('contact')"
+            class="w3-button w3-black w3-round-xxlarge">Contact Us</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-container w3-light-grey w3-hide-small">
+    <div class="w3-row-padding">
+      <div class="w3-col m6">
+        <div>
+          <h3 style="text-align: center;">Mobile & Web Development</h3>
+          <p>Thinking about developing a Mobile application or web application for your innovative idea or for
+            a small business but not sure about the technology and cost then a team of Qtometa will help you
+            in training and development.
+
+          </p>
+
+        </div>
+        <p style="text-align: center"><button (click)="navigate('contact')"
+            class="w3-button w3-black w3-round-xxlarge">Contact Us</button>
+        </p>
+      </div>
+      <div class="w3-col m6">
+        <img src="assets/AngularIonic.webp">
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="w3-container w3-light-grey   w3-hide-medium w3-hide-large">
+    <div class="w3-row-padding">
+      <div class="w3-col m6">
+        <img src="assets/AngularIonic.webp">
+      </div>
+      <div class="w3-col m6">
+        <div>
+          <h3 style="text-align: center;">Mobile & Web Development</h3>
+          <p>Thinking about developing a Mobile application or web application for your innovative idea or for
+            a small business but not sure about the technology and cost then a team of Qtometa will help you
+            in training and development.
+
+          </p>
+
+        </div>
+        <p style="text-align: center">
+          <button (click)="navigate('contact')" class="w3-button w3-black w3-round-xxlarge">Contact Us</button>
+
+        </p>
+
+
+      </div>
+    </div>
+  </div>
+</ion-content>

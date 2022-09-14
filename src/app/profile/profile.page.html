@@ -1,0 +1,74 @@
+<ion-header class="ion-no-border" [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">
+      Welcome, {{displayName}}
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content>
+
+  <div class="w3-container w3-padding-64 w-large" style="width:80%; margin:0 auto;">
+
+
+    <!-- <p style="text-align: center;"> -->
+
+    <!-- <input type="file" #filePicker (change)="onFileChoose($event)" accept="image/jpeg" /> -->
+    <!-- <input type="file" accept="image/jpeg" accept="image/*" #filePicker (change)="onFileChoose($event)" />
+    <ion-img *ngIf="image" class="avatar" [src]="image" (click)="getPicturefromGallery()">
+    </ion-img>
+    <ion-img *ngIf="!image" class="avatar " style="text-align: center;" src="assets/avatar.jpeg"
+      (click)="getPicturefromGallery()">
+    </ion-img> -->
+
+    <div class="container">
+      <input type="file" accept="image/jpeg" accept="image/*" #filePicker (change)="onFileChoose($event)" />
+      <ion-img *ngIf="image" class="image" [src]="image" (click)="getPicturefromGallery()">
+      </ion-img>
+      <ion-img *ngIf="!image" class="image" style="text-align: center;" src="assets/avatar.jpeg">
+      </ion-img>
+      <div class="overlay">
+        <a (click)="getPicturefromGallery()" class="icon" title="file upload">
+          <i class="fa fa-upload small"></i>
+        </a>
+      </div>
+    </div>
+    <!-- </p> -->
+
+
+    <ion-label> User Name:</ion-label>
+    <ion-input required [(ngModel)]="userName"> </ion-input>
+
+    <ion-label>Name:</ion-label>
+    <ion-input [(ngModel)]="displayName"></ion-input>
+
+    <ion-label>Profile Headline:</ion-label>
+    <ion-input [(ngModel)]="headline"></ion-input>
+
+    <ion-label>Profile Description:</ion-label>
+    <ion-textarea [(ngModel)]="bio"></ion-textarea>
+
+    <ion-label>Linkedin Profile:</ion-label>
+    <ion-input required [(ngModel)]="linkedin"></ion-input>
+
+    <!-- [(ngModel)]="s.endTime"  -->
+    <ion-label>Timezone:</ion-label>
+    <ion-select interface="popover" [(ngModel)]="timeZone" placeholder="Select..">
+      <ion-select-option *ngFor="let option of timeZonesList" value="{{option}}">
+        {{ option }}
+        <!-- <h4>{{ option }}</h4> -->
+      </ion-select-option>
+    </ion-select>
+
+
+  </div>
+
+  <p style="text-align: center;">
+    <button (click)="updateProfile()" class="w3-button w3-black w3-round-xxlarge">
+      Update Profile</button>
+  </p>
+</ion-content>

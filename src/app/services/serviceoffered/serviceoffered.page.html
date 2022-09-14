@@ -1,0 +1,88 @@
+<ion-header class="ion-no-border" [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title class="ion-text-center">
+      Services Offered by you!!
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <!-- <ion-item routerDirection="root" [routerLink]="['/','folder','services','addservice']" lines="none" detail="false"
+    routerLinkActive="selected">
+    <ion-icon color="dark" name="settings-outline" slot="end"></ion-icon>
+    <ion-label>Add Service</ion-label>
+  </ion-item> -->
+
+
+  <p style="text-align: right;margin-right: 50px;">
+    <button (click)="navigate('folder/services/addservice')" class="w3-button w3-black w3-round-xxlarge">
+      Add Service</button>
+  </p>
+
+
+
+
+  <!-- Work Section w3-padding-64 w3-theme-l5 -->
+  <div class="w3-container " style="width:100%; margin:0 auto;" id="home">
+    <!-- <h2><span>Latest Pega Videos</span></h2> -->
+    <!-- <div class="strike">
+    <span>Latest Pega Videos</span>
+  </div> -->
+
+    <!-- <h3 class="w3-center">OUR WORK</h3> -->
+    <p class="w3-center w3-large">
+      Services offered by {{this.displayName}} &nbsp;
+    </p>
+
+    <div class="w3-row-padding">
+      <div *ngFor="let result of serviceList" class="w3-col l6 m12" style="padding: 16px 15px;">
+
+        <div class="w3-card-4 w3-border w3-round-large" style="width:100%;">
+          <header class="w3-container">
+
+            <div class="w3-col m8 s9">
+              <h1>{{result.data().serviceName}}</h1>
+
+            </div>
+
+            <div class="w3-col m4 s3">
+              <p style="text-align: right;">
+
+                <button size="small" fill="clear" color="dark" (click)="presentPopover($event,result.id)">
+                  <!-- <ion-icon slot="end" name="ellipsis-horizontal-outline"></ion-icon> -->
+                  <i class='fa fa-ellipsis-h'></i>
+                </button>
+              </p>
+            </div>
+
+
+          </header>
+
+          <div class="w3-container">
+            <p>{{result.data().serviceDescription}}</p>
+          </div>
+
+          <footer class="w3-container">
+
+            <div class="w3-col m6 s8">
+              <h5> Duration : {{result.data().serviceDuration}} Minutes </h5>
+            </div>
+
+            <div class="w3-col m6 s4">
+              <h5> Price : {{result.data().servicePrice}} </h5>
+
+            </div>
+
+          </footer>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+</ion-content>

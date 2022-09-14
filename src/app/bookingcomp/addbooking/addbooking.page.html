@@ -1,0 +1,161 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="end">
+      <p style="text-align: right">
+        <button (click)="navigate('/signup')" class="w3-btn w3-white w3-border w3-border-red w3-round-large"
+          style="margin-right: 20px;">
+          Become - Creator</button>
+      </p>
+
+    </ion-buttons>
+    <ion-title class="w3-hide-medium w3-hide-large ion-text-left">topbrain
+    </ion-title>
+    <ion-title class="w3-hide-small ion-text-left" style="padding-left:100px;">topbrain</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+
+<ion-content>
+  <div class="w3-container w3-hide-small" >
+    <div class="w3-row-padding" style="padding:15px 2px;">
+      <div class="w3-col m6">
+
+        <!-- <div class="w3-card-4" style="width:80%;">
+          <header class="w3-container">
+            <h1>{{serviceName}}</h1>
+          </header>
+
+          <div class="w3-container">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+              ea commodo consequat.</p>
+          </div>
+
+          <footer class="w3-container w3-blue">
+            <h5>{{serviceDuration}}</h5>
+            <h5>{{bookingDate1}}</h5>
+          </footer>
+        </div> -->
+
+
+        <div class="w3-card-4">
+          <header class="w3-container w3-light-grey">
+            <div class="w3-col m8 s8">
+              <img src='{{photoURL}}' alt="Avatar" class="w3-left w3-circle w3-margin-right" style="width:60px;">
+              <h3>{{serviceName}}</h3>
+            </div>
+
+
+            <div class="w3-col m4 s4">
+              <p> <i class="fa fa-file"></i>&nbsp; Price: &nbsp; &nbsp;{{servicePrice}} </p>
+
+            </div>
+
+          </header>
+          <div class="w3-container">
+
+            <p>{{serviceDuration}} Minutes Video Call</p>
+            <hr>
+            <img src="assets/video.png" alt="Avatar" class="w3-left w3-circle w3-margin-right"
+              style="width:60px;margin-top:5px;">
+            <!-- <ion-icon  class="w3-left w3-circle w3-margin-right" style="width:60px"name="videocam-outline"></ion-icon> -->
+            <p>{{serviceDescription}}</p><br>
+          </div>
+          <p class="w3-block w3-dark-grey" style="text-align: center;">
+            {{serviceDuration}} Minutes on &nbsp;
+            {{bookingDate1}}
+          </p>
+        </div>
+
+
+      </div>
+
+
+      <div class="w3-col m6">
+        <div>
+          <ion-icon name="person" color="primary"></ion-icon>
+          <ion-input type="text" required placeholder="Your Name" [(ngModel)]="serviceTakerName"> </ion-input>
+          <ion-input type="email" required email placeholder="Your Email" [(ngModel)]="serviceTakerEmail"> </ion-input>
+
+        </div>
+        <p style="text-align: center"><button (click)="addBooking()"
+            class="w3-button w3-black w3-round-xxlarge">Confirm</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <div class="w3-container w3-hide-large w3-hide-medium">
+    <div class="w3-row-padding" style="">
+      <div class="w3-col m6">
+
+        <!-- <div class="w3-card-4" style="width:80%;">
+          <header class="w3-container">
+            <h1>{{serviceName}}</h1>
+          </header>
+
+          <div class="w3-container">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+              ea commodo consequat.</p>
+          </div>
+
+          <footer class="w3-container w3-blue">
+            <h5>{{serviceDuration}}</h5>
+            <h5>{{bookingDate1}}</h5>
+          </footer>
+        </div> -->
+
+
+        <div class="w3-card-4" >
+          <header class="w3-container">
+            <div class="w3-col m8 s8">
+              <img src='{{photoURL}}' alt="Avatar" class="w3-left w3-circle w3-margin-right" style="width:60px;">
+              <h3>{{serviceName}}</h3>
+            </div>
+
+
+            <div class="w3-col m4 s4">
+              <p> <i class="fa fa-file"></i>&nbsp; Price: &nbsp; &nbsp;{{servicePrice}} </p>
+
+            </div>
+
+          </header>
+          <div class="w3-container">
+
+            <p>{{serviceDuration}} Minutes Video Call</p>
+            <hr>
+            <img src="assets/video.png" alt="Avatar" class="w3-left w3-circle w3-margin-right"
+              style="width:60px;margin-top:5px;">
+            <!-- <ion-icon  class="w3-left w3-circle w3-margin-right" style="width:60px"name="videocam-outline"></ion-icon> -->
+            <p>{{serviceDescription}}</p><br>
+          </div>
+          <p class="w3-block w3-dark-grey" style="text-align: center;">
+            {{serviceDuration}} Minutes on &nbsp;
+            {{bookingDate1}}
+          </p>
+        </div>
+
+
+      </div>
+
+
+      <div class="w3-col m6">
+        <div>
+          <ion-icon name="person" color="primary"></ion-icon>
+          <ion-input type="text" required placeholder="Your Name" [(ngModel)]="serviceTakerName"> </ion-input>
+          <ion-input type="email" required email placeholder="Your Email" [(ngModel)]="serviceTakerEmail"> </ion-input>
+
+        </div>
+        <p style="text-align: center"><button (click)="addBooking()"
+            class="w3-button w3-black w3-round-xxlarge">Confirm</button>
+        </p>
+      </div>
+    </div>
+  </div>
+</ion-content>

@@ -1,0 +1,51 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/login"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Forgot password?</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+ 
+    <ion-grid>
+      <ion-row>
+        <ion-col *ngIf="!showMessage">
+          <h4>Enter your email address to reset your password.</h4>
+        </ion-col>
+      </ion-row>
+      <ion-row>
+        <ion-col size-sm="6" offset-sm="3" *ngIf="!showMessage">
+          <ion-list>
+            <ion-item>
+              <ion-label position="floating">E-Mail</ion-label>
+              <ion-input type="email" [(ngModel)]="email" required email #emailCtrl="ngModel"></ion-input>
+            </ion-item>
+            <ion-item *ngIf="!emailCtrl.valid && emailCtrl.touched" lines="none">
+              <ion-label>
+                Should be a valid email address.
+              </ion-label>
+            </ion-item>
+          </ion-list>
+        </ion-col>
+      </ion-row>
+      <ion-row>
+        <ion-col size-sm="6" offset-sm="3" *ngIf="!showMessage">
+          
+          <ion-button (click)="resetPassword()"  color="primary" expand="block">
+            Submit
+          </ion-button>
+
+        </ion-col>
+      </ion-row>
+      <ion-row>
+        <ion-col size-sm="6" offset-sm="3" *ngIf="showMessage">
+          <h4>
+            Instructions link have been send to your email for password reset. Make sure you check your spam folder as well.</h4>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+ 
+</ion-content>

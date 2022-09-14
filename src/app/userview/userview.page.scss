@@ -1,0 +1,88 @@
+
+ 
+
+  @media (max-width: 959px){
+
+    .avatar {
+        vertical-align: middle;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        border-width: 15px;
+        border: 5px solid red;
+        // margin-left:75px;
+      }
+    }
+
+
+    @media (min-width: 959px){
+
+        .avatar {
+            vertical-align: middle;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            border-width: 15px;
+            border: 5px solid red;
+            margin-left:75px;
+          }
+        }
+
+        .strike {
+          display: block;
+          text-align: center;
+          overflow: hidden;
+          white-space: nowrap; 
+          // line-height: 0.1em;
+          // margin: 10px 0 20px;
+          font-weight: 300;
+          font-size: 24px;
+          font-family:"Quicksand", sans-serif ;
+        }
+        
+        .strike > span {
+          position: relative;
+          display: inline-block;
+        }
+        
+        .strike > span:before,
+        .strike > span:after {
+          content: "";
+          position: absolute;
+          top: 50%;
+          width: 9999px;
+          height: 1px;
+          background: var(--ion-color-dark);
+        }
+        
+        .strike > span:before {
+          right: 100%;
+          margin-right: 15px;
+        }
+        
+        .strike > span:after {
+          left: 100%;
+          margin-left: 15px;
+        }
+
+
+        .ios {
+          ion-header {
+            ion-title {
+              padding-inline-start: 0;
+              padding-inline-end: 0;
+              text-align: center;
+          
+            }
+          }
+        }
+
+        hr {
+          display: block;
+          margin-top: 0.5em;
+          margin-bottom: 0.5em;
+          margin-left: auto;
+          margin-right: auto;
+          border-style: inset;
+          border-width: 1px;
+        }

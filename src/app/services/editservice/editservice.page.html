@@ -1,0 +1,45 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="goBack()">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Edit Service - {{serviceName}}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="w3-container w3-padding-64 w-large " style="width:80%; margin:0 auto;">
+    <!-- w3-border -->
+
+    <ion-label>Service Name </ion-label>
+    <ion-input required [(ngModel)]="serviceName"></ion-input>
+
+    <ion-label>Service Description </ion-label>
+    <ion-textarea placeholder="Enter more information here..." required [(ngModel)]="serviceDescription"></ion-textarea>
+
+
+    <ion-label style="padding-top: 10px;">Service Duration </ion-label> <br> <br>
+
+    <ion-button [color]="serviceDuration == '15' ? 'primary' : 'light'" (click)="serviceDuration = '15'">15 mins
+    </ion-button> &nbsp;
+    <ion-button [color]="serviceDuration == '30' ? 'primary' : 'light'" (click)="serviceDuration = '30'">30 mins
+    </ion-button>&nbsp;
+    <ion-button [color]="serviceDuration == '45' ? 'primary' : 'light'" (click)="serviceDuration = '45'">45 mins
+    </ion-button> &nbsp;
+    <ion-button [color]="serviceDuration == '60' ? 'primary' : 'light'" (click)="serviceDuration = '60'">60 mins
+    </ion-button>
+    <br> <br>
+
+    <ion-label type="number">Service Price</ion-label>
+    <ion-input type="number" [(ngModel)]="servicePrice"></ion-input>
+
+    <p style="text-align: center;">
+      <button (click)="editService()" class="w3-button w3-black w3-round-xxlarge">
+        Update Service</button>
+    </p>
+
+  </div>
+
+</ion-content>

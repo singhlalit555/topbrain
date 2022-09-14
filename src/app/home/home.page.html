@@ -1,0 +1,71 @@
+<ion-header class="ion-no-border" [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <!-- <ion-title>Home</ion-title> -->
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- <div class="w3-container w3-padding-64 w-large" style="width:80%; margin:0 auto;"> -->
+
+  <ion-grid class="ion-text-center">
+
+    <ion-row class="ion-margin">
+      <ion-col>
+        <!-- <ion-title> -->
+        <ion-text>
+          <b> Up-coming Bookings</b>
+        </ion-text>
+        <!-- </ion-title> -->
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="header-row">
+      <ion-col>
+        <ion-text>Service Name</ion-text>
+      </ion-col>
+
+      <ion-col>
+        <ion-text>Duration</ion-text>
+      </ion-col>
+
+      <ion-col>
+        <ion-text>Booking Date</ion-text>
+      </ion-col>
+    </ion-row>
+
+
+    <ion-row *ngFor="let booking of bookingList">
+      <ion-col>
+        <ion-text>
+          {{booking.data().serviceName}}
+        </ion-text>
+      </ion-col>
+
+      <ion-col>
+        <ion-text>
+          {{booking.data().serviceDuration}} Minutes
+        </ion-text>
+      </ion-col>
+
+      <ion-col>
+        <ion-text>
+
+          {{transformDate(booking.data().created)}}
+        </ion-text>
+      </ion-col>
+    </ion-row>
+
+  </ion-grid>
+
+  <!-- </div> -->
+
+
+
+
+
+
+</ion-content>
